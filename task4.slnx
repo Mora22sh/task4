@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="bouns4/bouns4.csproj" />
+  <Project Path="search1/search1.csproj" />
+  <Project Path="search2/search2.csproj" />
+  <Project Path="task4/task4.csproj" />
+</Solution>
